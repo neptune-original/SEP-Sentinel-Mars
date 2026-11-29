@@ -3,7 +3,7 @@
 **Can a CubeSat digital twin help turn a simple particle counter into a probabilistic space-weather alarm at Mars?**
 
 A fully simulated study that extends the orbit side of my final-year project
-([Design and Development of a Digital Twin of a 1U CubeSat](https://github.com/neptune-original/Digital-Twin-of-1U-CubeSat); code private) into a space-environment question:
+([Design and Development of a Digital Twin of a 1U CubeSat](https://github.com/neptune-original/Digital-Twin-of-1U-CubeSat)) into a space-environment question:
 detecting solar-storm particle events from noisy counts, with honest uncertainty.
 
 > All data are **simulated**. Every number quoted by this project is written by the code into [`RESULTS.md`](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/RESULTS.md).
@@ -11,13 +11,13 @@ detecting solar-storm particle events from noisy counts, with honest uncertainty
 
 ---
 
-## 1. Summary dashboard
+## 1. Summary
 
 ![Dashboard](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/07_dashboard.png)
 
 ---
 
-## 2. Animations
+## 2. Simulations
 
 **The filter learning in real time.** A virtual CubeSat orbits Mars (left), the bars show the filter's probability for each storm strength (top right), and the counts arrive bin by bin (bottom right). The dashed line is the hidden true storm level.
 
