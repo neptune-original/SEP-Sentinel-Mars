@@ -83,12 +83,13 @@ Noisy by construction (finite samples): read broad patterns only.
 Real SEP/particle data; multiple energy channels; learned (neural) emulators of the storm model; non-circular orbits; instrument response; coupling thermal and power constraints from the twin.
 
 ## 8. Run it
+(Note: Python is required for the code to run)
 
 ```bash
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
-python sep_sentinel.py            # ~1-3 minutes
-python sep_sentinel.py --quick    # fast test
+python sep_sentinel.py            
+python sep_sentinel.py --quick    
 ```
 
 Outputs are written to `outputs/`.
