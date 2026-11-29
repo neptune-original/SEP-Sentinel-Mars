@@ -70,7 +70,7 @@ Noisy by construction (finite samples): read broad patterns only.
 
 ---
 
-## 6. Honest limitations
+## 6. Limitations
 
 - Synthetic data only; one energy channel; constant background; no detector response; beam exactly along the Sun line; circular orbits.
 - Example storms are selected by a stated rule, never for looks.
@@ -78,9 +78,9 @@ Noisy by construction (finite samples): read broad patterns only.
 - Shadow share is an eclipse quantity; **no thermal model is simulated**.
 - This is Bayesian filtering with two fitted settings, **not deep learning**; it is a baseline for probabilistic ML on real data.
 
-## 7. Possible extensions
+## 7. Possible extensions (further work that could be potentially worked on)
 
-Real SEP/particle data; multiple energy channels; learned (neural) emulators of the storm model; non-circular orbits; instrument response; coupling thermal and power constraints from the twin.
+Using real SEP/particle data; multiple energy channels; learned (neural) emulators of the storm model; non-circular orbits; instrument response; coupling thermal and power constraints from the twin.
 
 ## 8. Run it
 (Note: Python is required for the code to run)
