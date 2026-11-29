@@ -99,11 +99,11 @@ Outputs will be as:
 |---|---|
 | `01_digital_twin_geometry.png` | orbit, shadow, predicted visibility |
 | `02_typical_storm.png`, `03_hard_storm.png` | worked examples |
-| `04_alarm_speed.png` | speed curves and shadow-start split |
+| `04_alarm_speed.png` | speed curves and shadow start split |
 | `05_orbit_design_map.png` | design study |
 | `06_scorecard.png` | calibration, sensitivity, seeds, learning |
-| `07_dashboard.png` | summary |
-| `08_belief_animation.gif`, `09_alarm_race.gif` | animations |
+| `07_dashboard.png` | overview |
+| `08_belief_animation.gif`, `09_alarm_race.gif` | simulation |
 | `RESULTS.md`, `metrics.json`, `*.csv` | all numbers and data |
 
  
