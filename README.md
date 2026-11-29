@@ -13,7 +13,7 @@ detecting solar-storm particle events from noisy counts, with honest uncertainty
 
 ## 1. Summary dashboard
 
-![Dashboard](outputs/07_dashboard.png)
+![Dashboard](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/07_dashboard.png)
 
 ---
 
@@ -21,11 +21,11 @@ detecting solar-storm particle events from noisy counts, with honest uncertainty
 
 **The filter learning in real time.** A virtual CubeSat orbits Mars (left), the bars show the filter's probability for each storm strength (top right), and the counts arrive bin by bin (bottom right). The dashed line is the hidden true storm level.
 
-![Belief animation](outputs/08_belief_animation.gif)
+![Belief animation](outputs/08_belief_animation.gif](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/08_belief_animation.gif)
 
 **The alarm race.** Three detectors watch the same data, tuned to the same false-alarm rate. Boxes light up when each one raises an alarm.
 
-![Alarm race](outputs/09_alarm_race.gif)
+![Alarm race](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/09_alarm_race.gif)
 
 ---
 
@@ -38,7 +38,7 @@ A CubeSat at Mars counts energetic particles every 10 minutes. Counts are random
 
 A digital twin knows exactly when those things happen. The question: **does that knowledge make detection faster or the uncertainty more honest?**
 
-![Twin geometry](outputs/01_digital_twin_geometry.png)
+![Twin geometry](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/01_digital_twin_geometry.png)
 
 ## 4. Method
 
@@ -52,21 +52,21 @@ A digital twin knows exactly when those things happen. The question: **does that
 ## 5. Results figures
 
 ### A typical storm (chosen by rule: median delay, not best-looking)
-![Typical storm](outputs/02_typical_storm.png)
+![Typical storm](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/02_typical_storm.png)
 
 ### A hard storm (starts in Mars' shadow, slow case)
-![Hard storm](outputs/03_hard_storm.png)
+![Hard storm](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/03_hard_storm.png)
 
 ### Alarm speed, and whether starting in shadow matters
-![Alarm speed](outputs/04_alarm_speed.png)
+![Alarm speed](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/04_alarm_speed.png)
 
 ### Orbit design map (altitude x beta angle)
 Noisy by construction (finite samples): read broad patterns only.
 
-![Orbit design map](outputs/05_orbit_design_map.png)
+![Orbit design map](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/05_orbit_design_map.png)
 
 ### Scorecard: honesty of error bars, sensitivity, seed stability, learned settings
-![Scorecard](outputs/06_scorecard.png)
+![Scorecard](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/06_scorecard.png)
 
 ---
 
