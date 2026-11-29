@@ -3,8 +3,8 @@ SEP-Sentinel-Mars
 =================
 Can a CubeSat digital twin turn a simple particle counter into a probabilistic
 space-weather alarm at Mars?
+Following is the code using python:
 =================
-
 """
 from __future__ import annotations
 
@@ -726,3 +726,10 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+"""
+END OF CODE
+=================
+Project SEP-Sentinel-Mars
+=================
+"""
