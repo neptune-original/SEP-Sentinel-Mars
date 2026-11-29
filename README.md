@@ -4,10 +4,10 @@
 
 A fully simulated study that extends the orbit side of my final-year project
 ([Design and Development of a Digital Twin of a 1U CubeSat](https://github.com/neptune-original/Digital-Twin-of-1U-CubeSat)) into a space-environment question:
-detecting solar-storm particle events from noisy counts, with honest uncertainty.
+detecting solar storm particle events from noisy counts, with honest uncertainty.
 
 > All data are **simulated**. Every number quoted by this project is written by the code (using Python) into [`RESULTS.md`](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/RESULTS.md).
-> This README deliberately contains no hand-typed results.
+> This README deliberately contains no typed results, instead gives an overall view, methodology, and summary.
 
 ---
 
