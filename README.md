@@ -34,7 +34,7 @@ detecting solar storm particle events from noisy counts, with honest uncertainty
 A CubeSat at Mars counts energetic particles every 10 minutes. Counts are random (Poisson, like raindrops), so a weak storm can hide in noise. Two geometric facts matter:
 
 - Mars blocks part of the sky, so fewer particles arrive from all directions.
-- A Sun-ward particle beam is blocked completely while the CubeSat is in Mars' shadow.
+- A Sun-ward particle beam is blocked completely while the CubeSat is in Mars shadow.
 
 A digital twin knows exactly when those things happen. The question: **does that knowledge make detection faster or the uncertainty more honest?**
 
@@ -42,19 +42,19 @@ A digital twin knows exactly when those things happen. The question: **does that
 
 ## 4. Method
 
-1. **Digital-twin geometry** – circular Mars orbit from Kepler's law; shadow (cylinder model) and sky-blocking from altitude and beta angle.
+1. **Digital-twin geometry** – circular Mars orbit from Kepler's law; shadow (cylinder model) and sky blocking from altitude and beta angle.
 2. **Simulated storms** – fast rise, slow decay; the particle direction mix changes over a few hours (beam first, more scattered later).
 3. **Bayesian filter** – a histogram of probabilities over storm strength (none, then 89 log-spaced levels), updated every 10 minutes: *predict* (storms drift, small chance of a jump), then *update* (Poisson likelihood given the exposure the twin predicts).
 4. **Deliberate model mismatch** – the filter assumes a fixed 50/50 particle mix; the simulated truth differs. The filter is wrong in the way real models are.
-5. **Learned settings** – the drift and jump-chance settings are chosen by maximising predictive likelihood.
-6. **Fair comparison** – three detectors (twin-aware Bayes, twin-blind Bayes, naive count threshold), each tuned to the same false-alarm rate on storm-free windows, repeated over several random seeds.
+5. **Learned settings** – the drift and jump chance settings are chosen by maximising predictive likelihood.
+6. **Fair comparison** – three detectors (twin-aware Bayes, twin-blind Bayes, naive count threshold), each tuned to the same false alarm rate on storm free windows, repeated over several random seeds.
 
 ## 5. Results 
 
-### A typical storm (chosen by rule: median delay, not best-looking)
+### A typical storm (chosen by rule: median delay, not best looking)
 ![Typical storm](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/02_typical_storm.png)
 
-### A hard storm (starts in Mars' shadow, slow case)
+### A hard storm (starts in Mars shadow, slow case)
 ![Hard storm](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/03_hard_storm.png)
 
 ### Alarm speed, and whether starting in shadow matters
