@@ -1,33 +1,13 @@
 #!/usr/bin/env python3
 """
-SEP-Sentinel 
+SEP-Sentinel-Mars
 =================
 Can a CubeSat digital twin turn a simple particle counter into a probabilistic
 space-weather alarm at Mars?
+=================
 
-THE STORY IN PLAIN LANGUAGE
-  * A solar storm sends fast charged particles ("solar energetic particles", SEPs) toward Mars.
-  * A tiny CubeSat carries a counter: "how many particles hit me in the last 10 minutes?"
-  * The counts are random (like raindrops), so a small storm can hide in the noise.
-  * Mars blocks part of the sky, and the Sun-ward beam of particles is blocked completely
-    when the CubeSat is in Mars' shadow.
-  * The digital twin (orbit + eclipse geometry from my final-year 1U CubeSat project) knows
-    WHEN the shadow happens. A Bayesian filter keeps a probability for every possible storm
-    strength and updates it every 10 minutes.
-
-WHAT IS HONEST ABOUT THIS EXPERIMENT (read before the interview)
-  * ALL DATA ARE SIMULATED. Numbers are illustrative, not calibrated to any real instrument.
-  * The filter is NOT told the true storm rules. In the simulated "truth", the particles start
-    as a Sun-ward beam and become more all-directional over a few hours. The filter assumes a
-    fixed 50/50 mix. So the filter's model is deliberately wrong, as real models are.
-  * Every alarm is tuned to the same false-alarm rate on storm-free simulations.
-  * Results are repeated over several random seeds and reported with their spread.
-  * Example storms are chosen by a stated rule (typical = median delay; hard = slow storm that
-    starts in shadow), never "best-looking".
-  * Every number in outputs/RESULTS.md is written by this code. Do not type numbers by hand.
-
-Run:  python sep_sentinel.py            (about 2-3 minutes)
-      python sep_sentinel.py --quick    (small, fast test)
+Run:  python sep_sentinel.py            
+      python sep_sentinel.py --quick    
 """
 from __future__ import annotations
 
@@ -48,7 +28,7 @@ from matplotlib.patches import Circle, Rectangle
 from scipy.special import gammaln
 
 # ----------------------------------------------------------------------------
-# Constants (all in one place so they are easy to change and to explain)
+# Constants (constant numericals that we are using)
 # ----------------------------------------------------------------------------
 MU_MARS = 4.282837e13          # m^3/s^2   Mars gravitational parameter
 R_MARS = 3389.5e3              # m         Mars radius
@@ -79,7 +59,7 @@ plt.rcParams.update({
 
 
 # ----------------------------------------------------------------------------
-# 1. DIGITAL-TWIN PART: where is the CubeSat, what can it "see"?
+# 1. DIGITAL-TWIN 
 # ----------------------------------------------------------------------------
 def orbit_geometry(alt_km, beta_deg, t_s, phase=0.0):
     """Circular orbit around Mars, frame with the Sun along +x.
@@ -148,7 +128,7 @@ def take(win, k):
 
 
 # ----------------------------------------------------------------------------
-# 3. THE BAYESIAN FILTER (a probability histogram updated every 10 minutes)
+# 3. THE BAYESIAN FILTER (a probability histogram which is updated every 10 minutes)
 # ----------------------------------------------------------------------------
 class BayesFilter:
     """Hidden Markov model over storm strength x (90 discrete levels from "none" to 200x background).
@@ -455,7 +435,7 @@ def plot_seed_dots(ax, runs):
 
 
 # ----------------------------------------------------------------------------
-# 5. SIMULATIONS IN GIF
+# 5. SIMULATIONS IN GIF 
 # ----------------------------------------------------------------------------
 def make_belief_gif(path, flt, wk, post, alt, beta):
     """GIF 1: CubeSat orbiting Mars, the filter's probability bars, and the counts arriving."""
@@ -552,7 +532,7 @@ def make_race_gif(path, flt, wk, res, k_all, alarms_idx):
 
 
 # ----------------------------------------------------------------------------
-# 6. HONEST, AUTO-WRITTEN RESULTS FILE
+# 6. RESULTS FILE
 # ----------------------------------------------------------------------------
 def ms(vals):
     v = np.array(vals, float)
