@@ -6,7 +6,7 @@ A fully simulated study that extends the orbit/eclipse side of my final-year pro
 (*Design and Development of a Digital Twin for a 1U CubeSat*; code private) into a space-environment question:
 detecting solar-storm particle events from noisy counts, with honest uncertainty.
 
-> All data are **simulated**. Every number quoted by this project is written by the code into [`outputs/RESULTS.md`]([RESULTS.md).
+> All data are **simulated**. Every number quoted by this project is written by the code into [`RESULTS.md`]([RESULTS.md).
 > This README deliberately contains no hand-typed results.
 
 ---
