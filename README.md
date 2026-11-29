@@ -11,7 +11,7 @@ detecting solar-storm particle events from noisy counts, with honest uncertainty
 
 ---
 
-## 1. Summary
+## 1. Overview
 
 ![Dashboard](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/07_dashboard.png)
 
