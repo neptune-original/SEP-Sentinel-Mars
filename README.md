@@ -92,7 +92,8 @@ python sep_sentinel.py
 python sep_sentinel.py --quick    
 ```
 
-Outputs are written to `outputs/`.
+All outputs are written to `outputs/`.
+Outputs will be as: 
 
 | File | Contents |
 |---|---|
@@ -105,4 +106,4 @@ Outputs are written to `outputs/`.
 | `08_belief_animation.gif`, `09_alarm_race.gif` | animations |
 | `RESULTS.md`, `metrics.json`, `*.csv` | all numbers and data |
 
-**Important:** the images show up on GitHub only if the `outputs/` folder is uploaded with the same file names.
+ 
