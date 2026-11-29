@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 SEP-Sentinel-Mars
 =================
@@ -6,8 +5,6 @@ Can a CubeSat digital twin turn a simple particle counter into a probabilistic
 space-weather alarm at Mars?
 =================
 
-Run:  python sep_sentinel.py            
-      python sep_sentinel.py --quick    
 """
 from __future__ import annotations
 
