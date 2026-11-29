@@ -49,7 +49,7 @@ A digital twin knows exactly when those things happen. The question: **does that
 5. **Learned settings** – the drift and jump-chance settings are chosen by maximising predictive likelihood.
 6. **Fair comparison** – three detectors (twin-aware Bayes, twin-blind Bayes, naive count threshold), each tuned to the same false-alarm rate on storm-free windows, repeated over several random seeds.
 
-## 5. Results figures
+## 5. Results 
 
 ### A typical storm (chosen by rule: median delay, not best-looking)
 ![Typical storm](https://github.com/neptune-original/SEP-Sentinel-Mars/blob/c30b12f1488a8e9ecde97d7c8d198f1882e50886/02_typical_storm.png)
@@ -74,7 +74,7 @@ Noisy by construction (finite samples): read broad patterns only.
 
 - Synthetic data only; one energy channel; constant background; no detector response; beam exactly along the Sun line; circular orbits.
 - Example storms are selected by a stated rule, never for looks.
-- Whether the twin beats the twin-blind filter is reported in `RESULTS.md`, whatever the answer is.
+- Whether the twin beats the twin-blind filter is reported in `RESULTS.md`, where from the results we found that the both filtered performed the same.
 - Shadow share is an eclipse quantity; **no thermal model is simulated**.
 - This is Bayesian filtering with two fitted settings, **not deep learning**; it is a baseline for probabilistic ML on real data.
 
